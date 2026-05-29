@@ -1,0 +1,4 @@
+interface:
+  display_name: "ReceiptXlsxFiller"
+  short_description: "Read PDF invoices in a folder and fill reimbursement XLSX rows"
+  default_prompt: "Use $receipt-xlsx-filler to read all PDF invoices in this folder and fill the reimbursement XLSX columns for order date, description, invoice company, invoice date, and category amount."
